@@ -1,0 +1,16 @@
+INFO     root:test_runner_3.py:27 0.用例ID:12, 模块:删, 场景:DELETE, 标题:删除学生信息
+INFO     root:preprocess_case.py:26 1.解析请求数据: {'method': 'delete', 'url': 'http://127.0.0.1:8009/api/deleteStu', 'headers': None, 'params': {'id': 74}, 'data': None, 'json': None, 'files': None}
+INFO     root:send_requests.py:10 2.发送HTTP请求，响应文本:{
+  "code": 200,
+  "data": {
+    "age": 20,
+    "class": "计算机2班",
+    "id": 74,
+    "name": "Test",
+    "sex": "男"
+  },
+  "message": "删除成功"
+}
+
+INFO     root:asserts.py:11 HTTP响应断言内容: 实际结果<删除成功> == 预期结果<删除成功>
+INFO     root:extractor.py:21 4.JDBC提取, 依据字段{"minTestID": 'SELECT id FROM student WHERE name="Test"'}提取, 全局变量为 {'maxTestID': 79, 'minTestID': 75}

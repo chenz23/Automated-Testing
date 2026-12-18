@@ -1,0 +1,283 @@
+INFO     root:test_runner_3.py:27 0.用例ID:1, 模块:查, 场景:SELECT, 标题:查询所有学生信息
+INFO     root:preprocess_case.py:26 1.解析请求数据: {'method': 'get', 'url': 'http://127.0.0.1:8009/api/students', 'headers': None, 'params': None, 'data': None, 'json': None, 'files': None}
+INFO     root:send_requests.py:10 2.发送HTTP请求，响应文本:{
+  "code": 200,
+  "data": [
+    {
+      "age": 19,
+      "class": "数学1班",
+      "id": 1,
+      "name": "Alice",
+      "sex": "女"
+    },
+    {
+      "age": 22,
+      "class": "计算机2班",
+      "id": 2,
+      "name": "Bobby",
+      "sex": "男"
+    },
+    {
+      "age": 19,
+      "class": "计算机2班",
+      "id": 3,
+      "name": "Charlie",
+      "sex": "男"
+    },
+    {
+      "age": 21,
+      "class": "数学1班",
+      "id": 4,
+      "name": "David",
+      "sex": "男"
+    },
+    {
+      "age": 18,
+      "class": "数学1班",
+      "id": 5,
+      "name": "Emma",
+      "sex": "女"
+    },
+    {
+      "age": 20,
+      "class": "数学1班",
+      "id": 6,
+      "name": "Frank",
+      "sex": "男"
+    },
+    {
+      "age": 19,
+      "class": "数学1班",
+      "id": 7,
+      "name": "Grace",
+      "sex": "女"
+    },
+    {
+      "age": 22,
+      "class": "数学1班",
+      "id": 8,
+      "name": "Henry",
+      "sex": "男"
+    },
+    {
+      "age": 20,
+      "class": "数学2班",
+      "id": 9,
+      "name": "Ivy",
+      "sex": "女"
+    },
+    {
+      "age": 19,
+      "class": "数学2班",
+      "id": 10,
+      "name": "Jack",
+      "sex": "男"
+    },
+    {
+      "age": 21,
+      "class": "数学2班",
+      "id": 11,
+      "name": "Kevin",
+      "sex": "男"
+    },
+    {
+      "age": 18,
+      "class": "数学2班",
+      "id": 12,
+      "name": "Lily",
+      "sex": "女"
+    },
+    {
+      "age": 20,
+      "class": "数学2班",
+      "id": 13,
+      "name": "Mike",
+      "sex": "男"
+    },
+    {
+      "age": 19,
+      "class": "数学2班",
+      "id": 14,
+      "name": "Nancy",
+      "sex": "女"
+    },
+    {
+      "age": 22,
+      "class": "计算机2班",
+      "id": 15,
+      "name": "Oscar",
+      "sex": "男"
+    },
+    {
+      "age": 20,
+      "class": "计算机2班",
+      "id": 16,
+      "name": "Peter",
+      "sex": "男"
+    },
+    {
+      "age": 19,
+      "class": "计算机1班",
+      "id": 17,
+      "name": "Queenie",
+      "sex": "女"
+    },
+    {
+      "age": 20,
+      "class": "计算机1班",
+      "id": 18,
+      "name": "Ryan",
+      "sex": "男"
+    },
+    {
+      "age": 18,
+      "class": "计算机1班",
+      "id": 19,
+      "name": "Sophia",
+      "sex": "女"
+    },
+    {
+      "age": 21,
+      "class": "计算机1班",
+      "id": 20,
+      "name": "Tom",
+      "sex": "男"
+    },
+    {
+      "age": 20,
+      "class": "计算机1班",
+      "id": 21,
+      "name": "Uma",
+      "sex": "女"
+    },
+    {
+      "age": 19,
+      "class": "计算机1班",
+      "id": 22,
+      "name": "Victor",
+      "sex": "男"
+    },
+    {
+      "age": 21,
+      "class": "计算机1班",
+      "id": 23,
+      "name": "Wendy",
+      "sex": "女"
+    },
+    {
+      "age": 22,
+      "class": "计算机1班",
+      "id": 24,
+      "name": "Xavier",
+      "sex": "男"
+    },
+    {
+      "age": 20,
+      "class": "计算机2班",
+      "id": 25,
+      "name": "Zack",
+      "sex": "男"
+    },
+    {
+      "age": 19,
+      "class": "计算机2班",
+      "id": 26,
+      "name": "Lura",
+      "sex": "女"
+    },
+    {
+      "age": 23,
+      "class": "计算机2班",
+      "id": 30,
+      "name": "Xixi",
+      "sex": "女"
+    },
+    {
+      "age": 19,
+      "class": "数学1班",
+      "id": 41,
+      "name": "upload1",
+      "sex": "女"
+    },
+    {
+      "age": 20,
+      "class": "数学2班",
+      "id": 42,
+      "name": "upload2",
+      "sex": "男"
+    },
+    {
+      "age": 21,
+      "class": "计算机1班",
+      "id": 43,
+      "name": "upload3",
+      "sex": "女"
+    },
+    {
+      "age": 22,
+      "class": "计算机2班",
+      "id": 44,
+      "name": "upload4",
+      "sex": "男"
+    },
+    {
+      "age": 19,
+      "class": "数学1班",
+      "id": 45,
+      "name": "upload5",
+      "sex": "女"
+    },
+    {
+      "age": 20,
+      "class": "数学2班",
+      "id": 46,
+      "name": "upload6",
+      "sex": "男"
+    },
+    {
+      "age": 21,
+      "class": "计算机1班",
+      "id": 47,
+      "name": "upload7",
+      "sex": "女"
+    },
+    {
+      "age": 22,
+      "class": "计算机2班",
+      "id": 48,
+      "name": "upload8",
+      "sex": "男"
+    },
+    {
+      "age": 20,
+      "class": "计算机2班",
+      "id": 74,
+      "name": "Test",
+      "sex": "男"
+    },
+    {
+      "age": 20,
+      "class": "计算机2班",
+      "id": 75,
+      "name": "Test",
+      "sex": "男"
+    },
+    {
+      "age": 20,
+      "class": "计算机2班",
+      "id": 76,
+      "name": "Test",
+      "sex": "男"
+    },
+    {
+      "age": 20,
+      "class": "计算机2班",
+      "id": 77,
+      "name": "Test",
+      "sex": "男"
+    }
+  ],
+  "message": "success"
+}
+
+INFO     root:asserts.py:11 HTTP响应断言内容: 实际结果<success> == 预期结果<success>

@@ -1,0 +1,1 @@
+{'method': 'put', 'url': 'http://127.0.0.1:8009/api/putStu', 'headers': None, 'params': None, 'data': None, 'json': {'id': 2, 'name': 'Bobby', 'sex': '男', 'age': 22, 'class': '计算机2班'}, 'files': None}
